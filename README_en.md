@@ -6,6 +6,12 @@ Android app for remotely controlling a local Strata LLM inference service: view 
 
 **The app contains no built-in addresses, ports, or keys** — all interface information is filled in by the user on the Settings page, making it suitable as a general-purpose open-source tool.
 
+## Screenshots
+
+| Status | Models | Monitor | Power |
+|---|---|---|---|
+| ![Status page](docs/screenshots/status.jpg) | ![Models page](docs/screenshots/models.jpg) | ![Monitor page](docs/screenshots/monitor.jpg) | ![Power page](docs/screenshots/power.jpg) |
+
 ## Features
 
 | Page | Features | Depends on |

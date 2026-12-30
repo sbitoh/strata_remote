@@ -6,6 +6,12 @@ Android 手机应用，远程操控 Strata 本地大模型推理服务：查看�
 
 **本应用不含任何内置地址、端口或密钥**——所有接口信息由用户在「设置」页自行填写，适合作为开源通用工具分发。
 
+## 界面截图
+
+| 状态 | 模型 | 监控 | 电源 |
+|---|---|---|---|
+| ![状态页](docs/screenshots/status.jpg) | ![模型页](docs/screenshots/models.jpg) | ![监控页](docs/screenshots/monitor.jpg) | ![电源页](docs/screenshots/power.jpg) |
+
 ## 功能
 
 | 页面 | 功能 | 依赖接口 |
